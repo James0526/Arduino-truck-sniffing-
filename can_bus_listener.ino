@@ -1,14 +1,14 @@
-// MCP2515 CAN bus listener for Arduino Pro Mini.
+// MCP2515 CAN bus listener for Arduino Nano (5V, ATmega328P).
 // Requires "MCP_CAN_lib" (Cory Fowler) and SPI library.
 
 #include <SPI.h>
 #include <mcp_can.h>
 
 // -------- User configuration --------
-const uint8_t CAN_CS_PIN = 10;        // Pro Mini: D10 is typical CS pin
+const uint8_t CAN_CS_PIN = 10;        // Nano: D10 is typical CS pin
 const uint32_t SERIAL_BAUD = 115200;  // Serial monitor baud rate
 const uint32_t CAN_SPEED = CAN_500KBPS;
-const uint8_t CAN_OSC = MCP_8MHZ;     // Change to MCP_16MHZ if your module uses 16MHz
+const uint8_t CAN_OSC = MCP_8MHZ;     // HiLetgo MCP2515 module uses 8MHz
 const uint8_t CAN_MODE = MCP_LISTENONLY;  // Use MCP_NORMAL if you need to transmit
 // ------------------------------------
 
